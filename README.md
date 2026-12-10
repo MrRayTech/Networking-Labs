@@ -1,39 +1,56 @@
-Networking Labs
+# IT Networking Portfolio
 
-Welcome to my hands-on networking portfolio.
+## About Me
 
-This repository documents my independent networking labs, troubleshooting exercises, and technical projects as I build practical experience in network support and administration.
+I am a retired U.S. Army veteran with a background in cybersecurity education, currently developing hands-on networking and IT support skills through Cisco Networking Academy and Cisco CCST Networking (100-150) exam preparation.
 
-Current Focus
-TCP/IP and IPv4 addressing
-Network troubleshooting
-DNS
-DHCP
-Routing and switching
-VLANs
-NAT
-Windows network diagnostics
-Cisco Packet Tracer
-Wireshark packet analysis
-Virtual networking
-Portfolio Goal
+## Portfolio Objective
 
-My goal is to demonstrate practical problem-solving skills by building networks, intentionally troubleshooting network failures, identifying root causes, applying solutions, and documenting the results.
+Demonstrate practical networking, configuration, troubleshooting, and technical documentation skills through guided training and independent projects.
 
-Projects
+## Portfolio Sections
 
-Projects will be added as they are completed.
+### 01 - Cisco Networking Academy
+- Getting Started with Cisco Packet Tracer
+- Networking Basics
+- Additional Cisco training
 
-Planned Labs
-Basic Network Build
-IP Addressing and Connectivity Troubleshooting
-DNS Troubleshooting
-DHCP Troubleshooting
-VLAN Troubleshooting
-Routing Troubleshooting
-NAT and Internet Connectivity
-Wireshark DNS Analysis
-TCP Connection Analysis
-Multi-Issue Network Troubleshooting
+### 02 - CCST Networking Practice Labs
+- Network fundamentals
+- IP addressing and subnetting
+- Network configuration
+- Connectivity testing
 
-Each project will include the problem, tools used, troubleshooting process, solution, verification, and supporting evidence.
+### 03 - Independent Portfolio Projects
+- Practical networking assessments
+- Small office network designs
+- Network implementation and verification
+
+### 04 - Network Troubleshooting
+- Connectivity diagnostics
+- Root cause identification
+- Corrective actions
+- Solution verification
+
+### 05 - Certificates and Training
+- Cisco Networking Academy certificates
+- Professional certifications
+- Additional IT training
+
+## Tools and Technologies
+
+- Cisco Packet Tracer
+- Wireshark
+- VirtualBox
+- Windows network diagnostic tools
+- GitHub
+
+## Certification Roadmap
+
+- Cisco CCST Networking (100-150) - In Progress
+
+## Portfolio Status
+
+This portfolio is continuously updated as training, labs, and independent projects are successfully completed.
+
+Guided training activities and independent projects are documented separately.
