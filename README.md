@@ -14,7 +14,7 @@ Explore my hands-on networking, technical troubleshooting and IT projects. Each 
 | [02 — CCST Networking Practice Labs](02-CCST-Practice-Labs/) | Wireless endpoint configuration, IPv4 addressing and connectivity practice |
 | [03 — Independent Portfolio Projects](03-Independent-Portfolio-Projects/) | Personal dedicated server deployment and troubleshooting; independent networking assessments to follow |
 | [04 — Network Troubleshooting](04-Network-Troubleshooting/) | Router hostname correction and verification |
-| 05 — Certificates and Training | Planned section |
+| [05 — Certificates and Training](05-Certificates-and-Training/) | Education and current professional development |
 | [06 — Academic IT Projects](06-Academic-IT-Projects/) | VLAN/DHCP network, AWS EC2 web server, and Node-RED/SQLite data workflow |
 
 ## Tools and Technologies
