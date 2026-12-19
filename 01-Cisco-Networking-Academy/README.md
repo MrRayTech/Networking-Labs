@@ -36,3 +36,14 @@ These activities represent guided technical training rather than professional IT
 | Configure a Wireless Router and Clients | 100%; assessment 19/19 | Connect Ethernet and coaxial devices, configure simulated home router and DHCP clients, set wireless SSID and security settings, and connect wired and wireless endpoints. |
 
 The completion and assessment scores above are based on learner screenshots. These are guided Cisco Networking Academy activities, not independent projects or professional employment. The course and CCST certification remain separate from individual module completion. Course material, assessment answers, local file paths and configuration secrets are not published.
+
+## Verified Module 2 — Network Components, Types, and Connections
+
+**Module progress:** 100% (20/20 activities), verified from the Academy progress screen.
+
+Topics completed:
+- Client and server roles, peer-to-peer networking and applications, and devices with multiple network roles.
+- Network infrastructure, network symbols, and endpoint devices.
+- Internet service provider (ISP) services and connection options, including cable and DSL.
+
+The knowledge-check activities shown are marked complete; numeric knowledge-check scores were not provided. This is coursework completion, not a certification or a separate practical lab assessment.
