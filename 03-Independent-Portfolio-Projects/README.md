@@ -1,31 +1,15 @@
 # Independent Portfolio Projects
 
-This section documents personal technical projects separately from course labs. Projects are described according to their actual progress.
+This section separates independent networking practicals and personal infrastructure projects from guided coursework.
 
-## Personal dedicated game server — deployment and troubleshooting
+| Project | Status | Skills demonstrated |
+| --- | --- | --- |
+| [Independent Practical 01 — Two routed subnets](Independent-Practical-01-Routed-Network.md) | Completed; cross-subnet communication verified | Router interface configuration, connectivity testing |
+| [Independent Practical 02 — Finance and Logistics](Finance-Logistics-Routed-Network.md) | Completed; cross-subnet communication verified | /27 subnetting, address planning, gateway selection and routing |
+| [Personal dedicated game server](Dedicated-Game-Server.md) | Ongoing; continued reliability not established | Server deployment, configuration, client connectivity and troubleshooting |
 
-**Project type:** Personal infrastructure project (ongoing)
-
-**Objective:** Establish a privately hosted dedicated game server and support client connectivity.
-
-**Work performed**
-- Worked with SteamCMD and dedicated server setup on a personal computer.
-- Configured and tested client connections, including connectivity from an Xbox client.
-- Investigated connection problems following wired and wireless network changes.
-- Explored migration to hosted infrastructure through Shockbyte and worked through server setup and configuration issues.
-
-**Skills practiced:** Server setup, network connectivity testing, troubleshooting, configuration management and service maintenance.
-
-**Status:** Deployment and troubleshooting work in progress; continued reliability has not been established.
-
-No private IP addresses, credentials, access codes or server connection information are published here.
-
-## Networking project assessments
-
-- [Finance and Logistics routed network — independent practical](Finance-Logistics-Routed-Network.md): configured two /27 networks, selected correct gateways and verified cross-network connectivity.
-
-Guided exercises are located in the CCST practice labs section instead.
+Guided exercises are listed in [CCST Networking Practice Labs](../02-CCST-Practice-Labs/).
 
 ## Evidence
 
-Original setup records and sanitized screenshots can be attached when available.
+These are written records of learner-reported results. Original project files and sanitized screenshots may be added when available. No credentials, private IP addresses or private server connection details are published.

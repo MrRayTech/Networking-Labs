@@ -1,30 +1,14 @@
 # Academic IT Projects
 
-The following projects were completed as part of cybersecurity degree coursework. They demonstrate academic, hands-on technical experience rather than professional IT employment.
+Projects from cybersecurity degree coursework. These demonstrate academic, hands-on technical experience rather than professional IT employment.
 
-## Network segmentation and wireless configuration
+| Project | Tools | Technical work |
+| --- | --- | --- |
+| [CYB 210 — VLAN, DHCP and wireless network](VLAN-DHCP-Wireless-Network.md) | Cisco Packet Tracer | Data, guest and video VLANs; DHCP; wireless and switch configuration |
+| [IT 423 — AWS EC2 LAMP web server](AWS-EC2-LAMP-Web-Server.md) | AWS EC2, Linux, LAMP | Deployed hosted web server and verified success page |
+| [IT 423 — Node-RED and SQLite IoT workflow](NodeRED-SQLite-IoT-Workflow.md) | Node-RED, SQLite, JSON, ERD | Entity-relationship design and JSON-to-database workflow |
 
-**Tools:** Cisco Packet Tracer
-
-Configured a simulated network using data, guest and video VLANs, switch access ports, guest router IP addressing, DHCP and wireless network settings.
-
-**Skills:** Network segmentation, IPv4 addressing, dynamic addressing, switch port configuration and wireless configuration.
-
-## AWS cloud web server
-
-**Tools:** AWS EC2, Linux, LAMP
-
-Deployed a cloud-hosted LAMP environment on an EC2 instance and verified the web server success page.
-
-**Skills:** Cloud infrastructure setup, web server deployment and verification.
-
-## IoT application data workflow
-
-**Tools:** Node-RED, SQLite, JSON, entity-relationship modeling
-
-Developed an entity-relationship diagram for an educational IoT system and configured a Node-RED workflow to process JSON data into SQLite.
-
-**Skills:** Data flow configuration, database design, data storage and technical documentation.
+The project pages describe recorded technical details and distinguish confirmed outcomes from unavailable test evidence.
 
 ## Evidence
 
