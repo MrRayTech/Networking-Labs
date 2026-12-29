@@ -22,7 +22,9 @@ No private IP addresses, credentials, access codes or server connection informat
 
 ## Networking project assessments
 
-Independent network builds will be added when completed and evaluated. Guided exercises are located in the CCST practice labs section instead.
+- [Finance and Logistics routed network — independent practical](Finance-Logistics-Routed-Network.md): configured two /27 networks, selected correct gateways and verified cross-network connectivity.
+
+Guided exercises are located in the CCST practice labs section instead.
 
 ## Evidence
 
