@@ -19,6 +19,14 @@ This section documents troubleshooting methods demonstrated in training or perso
 
 **Skills demonstrated:** Cisco IOS command-line navigation, identifying configuration discrepancies, corrective action, saving changes and verifying results.
 
+## Retail Help Desk: POS Connectivity Incident (RET-001)
+
+**Environment:** Guided Cisco Packet Tracer lab and simulated store support call.
+
+Diagnosed and corrected a default gateway discrepancy; verified restoration of local and corporate network connectivity and completed ticket documentation.
+
+[Review the full incident record, topology and before-and-after verification](RET-001-Retail-POS-Connectivity.md).
+
 ## Further practice
 
 Connectivity diagnosis, endpoint configuration, and addressing discrepancies are part of ongoing CCST practice.
