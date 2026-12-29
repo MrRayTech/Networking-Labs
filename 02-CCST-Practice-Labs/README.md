@@ -19,7 +19,23 @@ These are guided practice labs completed or practiced while preparing for the Ci
 
 **Tools:** Cisco Packet Tracer
 
-**Work practiced:** IPv4 addressing, subnet masks and CIDR prefix notation, endpoint configuration, and connectivity testing. Further subnetting and troubleshooting exercises remain in progress.
+**Work practiced:** IPv4 addressing, subnet masks and CIDR prefix notation, endpoint configuration, and connectivity testing. Additional exercises included /24, /25 and /27 subnet comparisons, routing between subnets, gateway fault diagnosis and verifying router interface state.
+
+## ARP and MAC address tables
+
+**Tools:** Cisco Packet Tracer, Cisco IOS
+
+- Used `arp -a` after local ping tests to inspect learned IP-to-MAC mappings.
+- Used `show mac address-table` on a switch to identify learned addresses and associated switch ports.
+- Observed how subnet differences affect the destinations reachable directly at Layer 2 and when traffic requires a router.
+
+## Routed connectivity and gateway troubleshooting
+
+- Configured router interface addressing and enabled interfaces.
+- Compared local and cross-subnet connectivity; identified and corrected an incorrectly configured endpoint gateway.
+- Used `show ip interface brief` and `show ip route` to verify interface status and connected routes.
+
+These are guided training exercises. The separate [Finance and Logistics independent practical](../03-Independent-Portfolio-Projects/Finance-Logistics-Routed-Network.md) documents the independent exercise and its results.
 
 ## Evidence
 
